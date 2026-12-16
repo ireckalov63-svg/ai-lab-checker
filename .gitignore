@@ -1,0 +1,13 @@
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+rubrics/.archive/
+
+# Local copies of the retired batch checker
+/check.py
+/works/
+/results/
+/rubrics/requirements.txt
