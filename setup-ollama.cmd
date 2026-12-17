@@ -2,11 +2,11 @@
 setlocal
 set "LAB_ACTION=%~1"
 echo AI Lab Checker - Ollama for Windows
-echo This allows https://test-lab-ireckalov.streamlit.app to access your local Ollama API.
+echo This allows https://ai-lab-checker-ehwxhvtshxbn8jfdhkyh8e.streamlit.app to access your local Ollama API.
 echo Run setup-ollama.cmd undo to remove this origin.
 powershell.exe -NoProfile -Command ^
  "$ErrorActionPreference='Stop';" ^
- "$site='https://test-lab-ireckalov.streamlit.app';" ^
+ "$site='https://ai-lab-checker-ehwxhvtshxbn8jfdhkyh8e.streamlit.app';" ^
  "$cli=(Get-Command ollama.exe -CommandType Application -ErrorAction Stop).Source;" ^
  "$app=Join-Path (Split-Path $cli) 'ollama app.exe';" ^
  "$old=[Environment]::GetEnvironmentVariable('OLLAMA_ORIGINS','User');" ^
