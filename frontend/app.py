@@ -62,7 +62,7 @@ if cloud:
     if S.local_status != "ready":
         with st.expander("Как подключить Ollama на этом компьютере"):
             st.markdown("Запустите Ollama и установите модель командой `ollama pull qwen2.5:7b`. "
-                        "В Windows выполните [setup-ollama.cmd](https://github.com/ireckalov63-svg/test-lab/blob/main/setup-ollama.cmd) "
+                        "В Windows выполните [setup-ollama.cmd](https://github.com/ireckalov63-svg/ai-lab-checker/blob/main/setup-ollama.cmd) "
                         "один раз. Разрешите браузеру доступ к локальной сети для этого сайта. "
                         "Если доступ заблокирован, измените разрешения сайта и обновите страницу.")
             st.caption("Без подключения работают только автоматические пункты. Скрипт разрешает этому сайту доступ к API Ollama.")
